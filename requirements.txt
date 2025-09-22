@@ -1,0 +1,6 @@
+tk
+speechrecognition
+pyttsx3
+requests
+geopy
+spotipy
